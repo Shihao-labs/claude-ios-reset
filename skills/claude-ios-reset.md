@@ -41,7 +41,7 @@ claude-ios-reset
 ### 方式三：直接运行脚本
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/claude-ios-reset.git
+git clone https://github.com/Shihao-labs/claude-ios-reset.git
 cd claude-ios-reset
 python src/guide.py
 ```

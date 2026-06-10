@@ -19,7 +19,7 @@
 ### 一键安装（macOS）
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_USERNAME/claude-ios-reset/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Shihao-labs/claude-ios-reset/main/install.sh | bash
 ```
 
 ### 使用

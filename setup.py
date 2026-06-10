@@ -16,7 +16,7 @@ setup(
     description="Reset Claude iOS app session when stuck on 'Something went wrong'",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/YOUR_USERNAME/claude-ios-reset",
+    url="https://github.com/Shihao-labs/claude-ios-reset",
     packages=find_packages(where="src"),
     package_dir={"": "src"},
     classifiers=[

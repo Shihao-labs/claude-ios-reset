@@ -19,7 +19,7 @@ cd "$TEMP_DIR"
 
 # 下载最新代码
 echo "📥 下载 claude-ios-reset..."
-git clone https://github.com/YOUR_USERNAME/claude-ios-reset.git 2>/dev/null || {
+git clone https://github.com/Shihao-labs/claude-ios-reset.git 2>/dev/null || {
     echo "⚠️  无法从 GitHub 下载，使用本地安装..."
     cp -r "$PWD" "$TEMP_DIR/claude-ios-reset"
 }
